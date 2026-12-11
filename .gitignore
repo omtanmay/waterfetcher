@@ -1,0 +1,8 @@
+.venv/
+venv/
+venv_tf/
+__pycache__/
+*.py[cod]
+kaggle-dataset-*/
+*.h5
+handwash_model_final/
