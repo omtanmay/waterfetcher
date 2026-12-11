@@ -1,14 +1,14 @@
-# Water Fetcher
+# Waterfetcher
 
-A webcam-based handwashing game prototype built with OpenCV and MediaPipe. It tracks up to two hands, awards points for two simple proximity-based gestures, and displays a timer and session result.
+A webcam-based handwashing game prototype built with OpenCV and MediaPipe. It tracks up to two hands, awards points for two proximity-based gestures, and displays a timer and session result.
 
 > This is an experimental demo. Its gesture checks do not verify that hands are clean or that proper handwashing technique was performed.
 
-## Requirements
+## Setup
 
-- Python 3.9 or newer
+- Python with support for the packages listed in `requirements.txt`
 - A webcam
-- Windows, macOS, or Linux with a graphical desktop
+- A graphical desktop environment
 
 Install dependencies from the project directory:
 
